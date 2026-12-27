@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>김재이 · 보안 포트폴리오</title><meta name="description" content="정보보안 신입 지원자 김재이의 포트폴리오">
+<style>
+:root{--bg:#fff;--fg:#17202c;--mute:#5d6878;--line:#e2e7ee;--card:#f7f9fb;--accent:#1f5fbf}
+@media(prefers-color-scheme:dark){:root{--bg:#0f141b;--fg:#e8edf4;--mute:#98a4b5;--line:#273140;--card:#161d27;--accent:#6ea8ff}}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:16px/1.7 -apple-system,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;word-break:keep-all}
+.wrap{max-width:880px;margin:auto;padding:0 20px}
+nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:18px;padding-block:12px;flex-wrap:wrap}a{color:var(--accent);text-decoration:none}nav a{color:var(--mute)}
+header{padding:72px 0 40px}h1{font-size:44px;line-height:1.2}header p{margin-top:12px}
+.flow{color:var(--accent);font-weight:700}
+section{padding:40px 0;border-top:1px solid var(--line);scroll-margin-top:56px}h2{margin-bottom:20px}h3{font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+.main{border-color:var(--accent);margin-bottom:14px}
+.date{color:var(--mute);font-size:14px}ul{padding-left:18px;margin-top:8px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.tags span{font-size:12px;border:1px solid var(--line);border-radius:99px;padding:0 9px;color:var(--mute)}
+.row{display:grid;grid-template-columns:160px 1fr;gap:16px;margin-bottom:24px}
+@media(max-width:600px){.row{grid-template-columns:1fr;gap:4px}h1{font-size:34px}}
+footer{padding:32px 0;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+</style></head><body>
+<nav><div class="wrap"><a href="#about">소개</a><a href="#projects">프로젝트</a><a href="#skills">기술</a><a href="#education">교육·학력</a></div></nav>
+<main class="wrap">
+<header id="about"><h1>김재이</h1><p class="flow">공격 재현 → 로그 분석 → 탐지 룰 검증</p>
+<p>웹 로그 기반 AI 공격 탐지 도구를 5인 팀으로 개발하며 탐지 룰 작성과 오탐 개선을 수행했습니다. 네트워크 분석, 디지털 포렌식, 악성코드 분석 프로젝트 경험이 있고, 반복 분석 작업의 자동화에 관심이 있습니다.</p>
+<p><a href="https://github.com/jaay-yy">GitHub</a></p></header>
+<section id="projects"><h2>프로젝트</h2>
+<article class="card main"><p class="date">2026.11 – 2026.12 · 5인 팀</p><h3>XETRA: 웹 로그 기반 AI 공격 탐지 도구</h3>
+<div class="tags"><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>React</span><span>Docker</span><span>nginx</span><span>Sigma</span><span>AWS</span></div>
+<ul><li>ARTEX로 테스트 서버를 4회 공격해 로그를 분석하고 Sigma 탐지 룰 작성</li><li>ffuf 스캐너 관련 오탐 사례를 분석해 R-072 탐지 룰 개선</li><li>IP·URL 처리와 판정 흐름 분석, pytest 기능 검증, 데모 공격 시나리오 테스트</li></ul>
+<p><a href="https://github.com/XETRA-Project/XETRA">팀 저장소 보기 →</a></p></article>
+<div class="grid"><article class="card"><p class="date">2023.11</p><h3>CAPEv2 분석 환경 구축 · StealBit 분석</h3><div class="tags"><span>CAPEv2</span><span>VirtualBox</span><span>Sysmon</span></div><ul><li>Windows 분석 VM 구성과 VBoxManage CLI 제어</li><li>Sysmon 이벤트 수집·전달 환경 구성, 로그 CSV 변환·분석 실습</li></ul></article><article class="card"><p class="date">2023.11</p><h3>다크웹 유출 정보 수집·알림 프로그램</h3><div class="tags"><span>Python</span><span>Tor</span><span>Selenium</span></div><ul><li>다크웹 크롤러 개발</li><li>랜섬웨어 유출 사이트 수집 구조, OCR 추출, Telegram Bot 알림 흐름 검토</li></ul></article><article class="card"><p class="date">2023.10</p><h3>디지털 포렌식 아티팩트 수집 도구</h3><div class="tags"><span>C++</span><span>Windows</span></div><ul><li>파일 선택·내보내기, Event ID별 이벤트 분류, 검색·압축 기능 구현</li></ul></article><article class="card"><p class="date">2023.09</p><h3>블록체인 정보 수집·분석 시스템</h3><div class="tags"><span>Python</span><span>Orbit</span><span>GraphML</span></div><ul><li>지갑 거래 내역 수집, 지갑 간 관계 그래프 시각화, JSON·GraphML 내보내기</li></ul></article><article class="card"><p class="date">2023.08</p><h3>네트워크 패킷 분석 도구</h3><div class="tags"><span>Python</span><span>Scapy</span><span>PyQt6</span></div><ul><li>실시간 캡처와 PCAP 분석 기능 구현</li><li>패킷 검색·정렬·내보내기, 포트별 발생 상위 5개 그래프</li></ul></article></div></section>
+<section id="skills"><h2>기술</h2><div class="grid"><div class="card"><h3>언어</h3><p>Python, C++</p></div><div class="card"><h3>탐지·로그 분석</h3><p>Sigma, YARA, Snort, Sysmon, JSONL</p></div><div class="card"><h3>네트워크</h3><p>Wireshark, Scapy, PyShark, Nmap</p></div><div class="card"><h3>모의해킹·리버싱</h3><p>Burp Suite, IDA, x32dbg</p></div><div class="card"><h3>악성코드·위협 분석</h3><p>CAPEv2, Volatility, Maltego, OSINT</p></div><div class="card"><h3>환경·협업</h3><p>Docker, VirtualBox, AWS, Git/GitHub</p></div></div></section>
+<section id="education"><h2>교육·학력</h2><article class="row"><p class="date">2026.07 – 2026.12</p><div><h3>KISA 기업수요기반 화이트해커 양성과정</h3><ul><li>웹 해킹, 시스템 해킹, SIEM 구축 및 탐지 실습, AI 보안 교육</li><li>BAS 공격 모듈 분석: 공격 코드와 로그를 대조해 실제 수행 행위 확인</li><li>ARTEX 등 AI 침투 프레임워크 4종의 구조·실행 로그 비교 분석</li><li>승인된 테스트 환경에서 취약점 후보를 증거로 검증해 보고서 작성</li></ul></div></article><article class="row"><p class="date">2023.11 – 2023.12</p><div><h3>KISA 아카데미</h3><ul><li>MITRE ATT&amp;CK 기반 Red Teaming, YARA, CTF 기반 침해사고 대응 훈련</li><li>IDA·x32dbg를 이용한 악성코드 샘플 분석</li></ul></div></article><article class="row"><p class="date">2023.05 – 2023.11</p><div><h3>구름 정보보호전문가 양성과정 (수료)</h3><ul><li>네트워크 보안, 디지털 포렌식, 리버스 엔지니어링, 위협 인텔리전스</li><li>Snort IDS·T-Pot 허니팟 구축, Maltego 관계 분석</li><li>DerpLoader 분석: API 호출·메모리 언패킹 추적을 통한 Vidar Stealer 분석</li></ul></div></article><article class="row"><p class="date">2018.03 – 2022.02</p><div><h3>명지대학교 피아노과 (졸업)</h3></div></article></section>
+</main><footer><div class="wrap">© 2026 김재이</div></footer></body></html>
